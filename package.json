@@ -14,7 +14,7 @@
   },
   "homepage": "https://github.com/mattiabasone/CanopyGUIEnhancer#readme",
   "dependencies": {
-    "gulp": "^4.0.2",
+    "gulp": "^5.0.1",
     "gulp-concat": "^2.6.1",
     "gulp-uglify-es": "^2.0.0"
   },
